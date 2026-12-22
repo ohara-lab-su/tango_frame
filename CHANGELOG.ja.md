@@ -3,6 +3,12 @@
 [![en](https://img.shields.io/badge/lang-en-red.svg)](https://github.com/ohara-lab-su/tango_frame/blob/main/CHANGELOG.en.md)
 [![ja](https://img.shields.io/badge/lang-ja-yellow.svg)](https://github.com/ohara-lab-su/tango_frame/blob/main/CHANGELOG.md)
 
+## v0.1.6 (2026-12-22)
+
+- パッケージの `__version__` と `version.py` の `version()` で、
+  インストールした配布物の版を取得できる。版番号は pyproject.toml で管理する。
+  <!-- modified by Kengo NAKADA (kengo.nakada@gmail.com) -->
+
 ## v0.1.1 - 2026-10-17
 
 標準的な TANGO 環境で使用するための設定機能およびクライアント機能を追加。
