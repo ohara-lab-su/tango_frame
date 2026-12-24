@@ -3,6 +3,11 @@
 [![en](https://img.shields.io/badge/lang-en-red.svg)](https://github.com/ohara-lab-su/tango_frame/blob/main/CHANGELOG.en.md)
 [![ja](https://img.shields.io/badge/lang-ja-yellow.svg)](https://github.com/ohara-lab-su/tango_frame/blob/main/CHANGELOG.md)
 
+## v0.1.7 (2026-12-24)
+
+- bugfix
+  <!-- modified by K.NAKADA (kengo.nakada@gmail.com,kengo.nakada@mat.shimane-u.ac.jp) -->
+
 ## v0.1.6 (2026-12-22)
 
 - パッケージの `__version__` と `version.py` の `version()` で、

@@ -260,3 +260,7 @@ cd docs
 現在のバージョン: **0.1.4**
 
 変更内容は [CHANGELOG.md](CHANGELOG.md) を参照。
+
+## 作者
+
+K.NAKADA (kengo.nakada@gmail.com,kengo.nakada@mat.shimane-u.ac.jp)

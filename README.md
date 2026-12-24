@@ -262,3 +262,7 @@ cd docs
 Current version: **0.1.4**
 
 See [CHANGELOG.md](CHANGELOG.md).
+
+## Author
+
+K.NAKADA (kengo.nakada@gmail.com,kengo.nakada@mat.shimane-u.ac.jp)
