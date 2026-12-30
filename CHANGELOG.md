@@ -3,6 +3,12 @@
 [![en](https://img.shields.io/badge/lang-en-red.svg)](https://github.com/ohara-lab-su/tango_frame/blob/main/CHANGELOG.en.md)
 [![ja](https://img.shields.io/badge/lang-ja-yellow.svg)](https://github.com/ohara-lab-su/tango_frame/blob/main/CHANGELOG.md)
 
+## v0.1.9 (2026-12-31)
+
+- Reverted the v0.1.8 changes to TANGO type conversion and Sphinx file
+  selection. Both use the v0.1.7 implementation again.
+  <!-- modified by K.NAKADA (kengo.nakada@gmail.com,kengo.nakada@mat.shimane-u.ac.jp) -->
+
 ## v0.1.8 (2026-12-31)
 
 - Write the existing TANGO value conversion and Sphinx file selection with

@@ -3,6 +3,12 @@
 [![en](https://img.shields.io/badge/lang-en-red.svg)](https://github.com/ohara-lab-su/tango_frame/blob/main/CHANGELOG.en.md)
 [![ja](https://img.shields.io/badge/lang-ja-yellow.svg)](https://github.com/ohara-lab-su/tango_frame/blob/main/CHANGELOG.md)
 
+## v0.1.9 (2026-12-31)
+
+- v0.1.8 の変更を取り消し、TANGO の型変換と Sphinx のファイル選択を
+  v0.1.7 の実装に戻しました。
+  <!-- modified by K.NAKADA (kengo.nakada@gmail.com,kengo.nakada@mat.shimane-u.ac.jp) -->
+
 ## v0.1.8 (2026-12-31)
 
 - 既存の TANGO 型変換と Sphinx のファイル選択で条件分岐と反復を明示しました。

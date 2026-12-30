@@ -48,10 +48,5 @@ html_theme_options = {
     "navigation_depth": 4,
     "titles_only": False,
 }
-html_static_path = []
-if os.path.isdir(os.path.join(DOCS_DIR, "_static")):
-    html_static_path.append("_static")
-
-html_extra_path = []
-if os.path.isfile(os.path.join(DOCS_DIR, "robots.txt")):
-    html_extra_path.append("robots.txt")
+html_static_path = ["_static"] if os.path.isdir(os.path.join(DOCS_DIR, "_static")) else []
+html_extra_path = ["robots.txt"] if os.path.isfile(os.path.join(DOCS_DIR, "robots.txt")) else []
