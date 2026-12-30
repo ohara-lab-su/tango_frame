@@ -23,14 +23,21 @@ def _encode(value: Any) -> Any:
             "data": base64.b64encode(value).decode("ascii"),
         }
     if isinstance(value, tuple):
-        return {
-            _TYPE_KEY: "tuple",
-            "items": [_encode(item) for item in value],
-        }
+        items = []
+        for item in value:
+            items.append(_encode(item))
+        return {_TYPE_KEY: "tuple", "items": items}
     if isinstance(value, list):
-        return [_encode(item) for item in value]
+        items = []
+        for item in value:
+            items.append(_encode(item))
+        return items
     if isinstance(value, dict):
-        return {str(key): _encode(item) for key, item in value.items()}
+        encoded = {}
+        for key, item in value.items():
+            name = str(key)
+            encoded[name] = _encode(item)
+        return encoded
     return value
 
 
@@ -44,14 +51,23 @@ def _decode(value: Any) -> Any:
         Restored Python value.
     """
     if isinstance(value, list):
-        return [_decode(item) for item in value]
+        items = []
+        for item in value:
+            items.append(_decode(item))
+        return items
     if isinstance(value, dict):
         value_type = value.get(_TYPE_KEY)
         if value_type == "bytes":
             return base64.b64decode(value["data"].encode("ascii"))
         if value_type == "tuple":
-            return tuple(_decode(item) for item in value["items"])
-        return {key: _decode(item) for key, item in value.items()}
+            items = []
+            for item in value["items"]:
+                items.append(_decode(item))
+            return tuple(items)
+        decoded = {}
+        for key, item in value.items():
+            decoded[key] = _decode(item)
+        return decoded
     return value
 
 
