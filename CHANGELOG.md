@@ -5,7 +5,9 @@
 
 ## v0.1.9 (2026-12-31)
 
-- Reverted the v0.1.8 changes to TANGO type conversion and Sphinx file
+- Because numerous critical bugs were found in the changes made over the preceding
+  24 hours, this release reverts
+  the v0.1.8 changes to TANGO type conversion and Sphinx file
   selection. Both use the v0.1.7 implementation again.
   <!-- modified by K.NAKADA (kengo.nakada@gmail.com,kengo.nakada@mat.shimane-u.ac.jp) -->
 
