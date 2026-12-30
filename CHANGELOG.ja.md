@@ -5,7 +5,8 @@
 
 ## v0.1.9 (2026-12-31)
 
-- v0.1.8 の変更を取り消し、TANGO の型変換と Sphinx のファイル選択を
+- 直前の24時間に行った一連の修正に致命的な不具合が多数見つかったため、
+  v0.1.8 の変更を取り消し、TANGO の型変換と Sphinx のファイル選択を
   v0.1.7 の実装に戻しました。
   <!-- modified by K.NAKADA (kengo.nakada@gmail.com,kengo.nakada@mat.shimane-u.ac.jp) -->
 
