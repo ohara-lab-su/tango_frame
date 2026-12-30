@@ -3,6 +3,13 @@
 [![en](https://img.shields.io/badge/lang-en-red.svg)](https://github.com/ohara-lab-su/tango_frame/blob/main/CHANGELOG.en.md)
 [![ja](https://img.shields.io/badge/lang-ja-yellow.svg)](https://github.com/ohara-lab-su/tango_frame/blob/main/CHANGELOG.md)
 
+## v0.1.8 (2026-12-31)
+
+- Write the existing TANGO value conversion and Sphinx file selection with
+  explicit branching and iteration. For the compared cases, payloads,
+  restored values and types, and errors matched v0.1.7.
+  <!-- modified by K.NAKADA (kengo.nakada@gmail.com,kengo.nakada@mat.shimane-u.ac.jp) -->
+
 ## v0.1.7 (2026-12-24)
 
 - bugfix
