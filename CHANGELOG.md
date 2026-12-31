@@ -9,6 +9,9 @@
   24 hours, this release reverts
   the v0.1.8 changes to TANGO type conversion and Sphinx file
   selection. Both use the v0.1.7 implementation again.
+  The only differences between `main` just before the [v0.1.8](https://github.com/ohara-lab-su/tango_frame/pull/16)
+  update and the [v0.1.9 rollback](https://github.com/ohara-lab-su/tango_frame/pull/17) are the version
+  in `pyproject.toml` and the changelogs. The v0.1.8 tag remains in place.
   <!-- modified by K.NAKADA (kengo.nakada@gmail.com,kengo.nakada@mat.shimane-u.ac.jp) -->
 
 ## v0.1.8 (2026-12-31)
